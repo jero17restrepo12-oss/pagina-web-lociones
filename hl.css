@@ -1,0 +1,240 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+  background:#0d0d0d;
+  color:white;
+}
+
+/* HEADER */
+
+header{
+  width:100%;
+  padding:20px 8%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  background:black;
+  position:fixed;
+  top:0;
+  z-index:1000;
+}
+
+.logo{
+  font-size:2rem;
+  font-weight:bold;
+  color:#d4af37;
+  letter-spacing:2px;
+}
+
+nav a{
+  color:white;
+  text-decoration:none;
+  margin-left:20px;
+  transition:0.3s;
+}
+
+nav a:hover{
+  color:#d4af37;
+}
+
+/* HERO */
+
+.hero{
+  height:100vh;
+  background:
+  linear-gradient(rgba(0,0,0,0.6),
+  rgba(0,0,0,0.7)),
+  url("https://images.unsplash.com/photo-1523293182086-7651a899d37f?q=80&w=1600&auto=format&fit=crop");
+
+  background-size:cover;
+  background-position:center;
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  padding:20px;
+}
+
+.hero-content{
+  max-width:700px;
+}
+
+.hero h1{
+  font-size:5rem;
+  color:#d4af37;
+  margin-bottom:20px;
+}
+
+.hero p{
+  font-size:1.3rem;
+  line-height:1.8;
+  margin-bottom:30px;
+}
+
+.hero button{
+  padding:15px 35px;
+  border:none;
+  border-radius:30px;
+  background:#d4af37;
+  color:black;
+  font-size:1rem;
+  font-weight:bold;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.hero button:hover{
+  background:white;
+  transform:scale(1.1);
+}
+
+/* PRODUCTOS */
+
+.productos{
+  padding:100px 8%;
+}
+
+.productos h2{
+  text-align:center;
+  margin-bottom:50px;
+  color:#d4af37;
+  font-size:3rem;
+}
+
+.contenedor-productos{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:30px;
+}
+
+.card{
+  background:#1b1b1b;
+  border-radius:20px;
+  overflow:hidden;
+  transition:0.4s;
+  box-shadow:0 5px 15px rgba(0,0,0,0.5);
+}
+
+.card:hover{
+  transform:translateY(-10px);
+}
+
+.card img{
+  width:100%;
+  height:300px;
+  object-fit:cover;
+}
+
+.card h3{
+  color:#d4af37;
+  margin:20px;
+}
+
+.card p{
+  margin:0 20px;
+  line-height:1.6;
+}
+
+.card span{
+  display:block;
+  margin:20px;
+  font-size:1.5rem;
+  font-weight:bold;
+}
+
+.card button{
+  margin:20px;
+  padding:12px 20px;
+  border:none;
+  border-radius:25px;
+  background:#d4af37;
+  color:black;
+  font-weight:bold;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.card button:hover{
+  background:white;
+}
+
+/* NOSOTROS */
+
+.nosotros{
+  padding:100px 10%;
+  text-align:center;
+  background:#111;
+}
+
+.nosotros h2{
+  color:#d4af37;
+  margin-bottom:20px;
+  font-size:3rem;
+}
+
+.nosotros p{
+  max-width:800px;
+  margin:auto;
+  line-height:2;
+  font-size:1.1rem;
+}
+
+/* FOOTER */
+
+footer{
+  background:black;
+  padding:60px 10%;
+  text-align:center;
+}
+
+footer h2{
+  color:#d4af37;
+  margin-bottom:30px;
+  font-size:2.5rem;
+}
+
+.redes{
+  display:flex;
+  flex-direction:column;
+  gap:20px;
+}
+
+.redes a{
+  color:white;
+  text-decoration:none;
+  font-size:1.2rem;
+  transition:0.3s;
+}
+
+.redes a:hover{
+  color:#d4af37;
+}
+
+.redes i{
+  margin-right:10px;
+}
+
+.copy{
+  margin-top:40px;
+  color:#777;
+}
+
+/* MENSAJE */
+
+.mensaje{
+  position:fixed;
+  bottom:20px;
+  right:20px;
+  background:#d4af37;
+  color:black;
+  padding:15px 25px;
+  border-radius:10px;
+  display:none;
+  font-weight:bold;
+}
